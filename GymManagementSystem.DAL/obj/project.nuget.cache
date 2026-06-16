@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "uIDfIcLvC78=",
+  "dgSpecHash": "+qQU8I5L4HE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\yasse\\Downloads\\GymManagementSystem_FIXED\\GymSolution\\GymManagementSystem.DAL\\GymManagementSystem.DAL.csproj",
+  "projectFilePath": "C:\\Users\\yasse\\Downloads\\GymManagementSystem3\\GymSolution\\GymManagementSystem.DAL\\GymManagementSystem.DAL.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\yasse\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\yasse\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",
